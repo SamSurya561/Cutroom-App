@@ -40,7 +40,7 @@ Connect Claude once in **Settings**, then say what you want: *"Make a 16 second 
 
 1. **Download** [`Cutroom.Setup.2.1.0.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom.Setup.2.1.0.exe) (about 484 MB) and run it. Everything is included.
 2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
-3. **Ask for a trial** in Cutroom with your name and email, then open the link in the mail.
+3. **Press Continue with Google** in Cutroom. Or press **Create account**, type your name, email and a password, then open the link in the mail.
 4. **Wait for approval.** Cutroom opens by itself when the owner lets you in, and your 7 days start.
 5. **Connect Claude** (optional): *Settings → Claude → Connect Claude*. You need Claude Code or the Claude desktop app and your own Claude account.
 
