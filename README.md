@@ -1,0 +1,74 @@
+<p align="center"><img src="docs/media/logo.svg" width="96" alt="Cutroom logo"></p>
+<h1 align="center">Cutroom</h1>
+<p align="center"><b>A video editor for Windows that Claude can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
+<p align="center">
+<img alt="Version 2.1.0" src="https://img.shields.io/badge/version-2.1.0-39FF6A?style=flat-square&labelColor=0B0D0C">
+<img alt="Public beta" src="https://img.shields.io/badge/status-beta-39FF6A?style=flat-square&labelColor=0B0D0C">
+<img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-39FF6A?style=flat-square&labelColor=0B0D0C">
+<img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-39FF6A?style=flat-square&labelColor=0B0D0C">
+</p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom.Setup.2.1.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta-trial-and-price">Trial and price</a> · <a href="#your-files-and-privacy">Privacy</a></p>
+
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
+<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom-Launch.mp4">Launch video, 64 s, with sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
+
+## Watch the agents work
+
+<img src="docs/media/agents.jpg" width="100%" alt="Coloured agent cursors placing clips, titles and colour on the timeline">
+
+Connect Claude once in **Settings**, then say what you want: *"Make a 16 second reel from these clips, cut on the beat."* Claude looks at your footage, listens to the sound, edits, checks the result and exports. Every coloured cursor is a real change to your project, and every change can be undone.
+
+| Way to start | What happens |
+|---|---|
+| **Full edit** | Claude decides everything and gives you a finished video |
+| **Plan first** | You see the plan and say yes before anything is cut |
+| **Step by step** | One stage at a time: story, cuts, graphics, colour, sound |
+| **Style edit** | Give one clip of someone talking and pick one of 84 styles |
+
+## Or do it all by hand
+
+| | |
+|---|---|
+| <img src="docs/media/colour.jpg" alt="Lumetri Color panel with scopes"><br>**Colour.** Light, white balance, wheels, curves, one-colour changes, scopes and 52 looks. | <img src="docs/media/keyframes.jpg" alt="Graph editor with keyframe curves"><br>**Keyframes.** Move any number over time and shape it in the graph. |
+| <img src="docs/media/effects.jpg" alt="Effects library with live previews"><br>**Library.** 69 effects, 24 transitions and 29 title animations, each with a moving preview. | <img src="docs/media/captions.jpg" alt="Animated captions in Tanglish"><br>**Captions.** Word by word, in several looks. Tamil speech can be written in English letters. |
+| <img src="docs/media/styles.jpg" alt="Shelf of ready styles"><br>**Styles.** 84 complete looks, for people talking and for videos without a face. | <img src="docs/media/assets.jpg" alt="SUN asset pack"><br>**SUN pack.** 599 overlays, backgrounds, transitions, sounds and looks, built in. |
+| <img src="docs/media/themes.jpg" alt="Theme Studio"><br>**Theme Studio.** 27 themes for the app and for your titles. | <img src="docs/media/export.jpg" alt="Export choices"><br>**Export.** H.264, 10 bit HEVC, ProRes, see-through video, GIF or only sound, up to 4K. |
+
+**Also inside:** razor, ripple, roll, slip and slide tools · speed changes, reverse, stabilise and slow motion · masks, blend modes, 3D and particles · mixer with voice clean-up and automatic loudness · Premiere Pro projects in and out · `.mogrt` templates and presets already on your PC · your own [plugins](docs/plugins.md) · panels you can drag and resize.
+
+## Get started
+
+1. **Download** [`Cutroom.Setup.2.1.0.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom.Setup.2.1.0.exe) (about 484 MB) and run it. Everything is included.
+2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
+3. **Ask for a trial** in Cutroom with your name and email, then open the link in the mail.
+4. **Wait for approval.** Cutroom opens by itself when the owner lets you in, and your 7 days start.
+5. **Connect Claude** (optional): *Settings → Claude → Connect Claude*. You need Claude Code or the Claude desktop app and your own Claude account.
+
+Needs Windows 10 (version 1809) or newer, 64-bit. A graphics card makes preview and export faster.
+
+<img src="docs/media/trial.jpg" width="100%" alt="The screen after the trial: buy on WhatsApp or ask for another trial">
+
+## Beta, trial and price
+
+| | |
+|---|---|
+| **Beta** | The owner approves every account |
+| **Trial** | Free, 7 days from approval. It ends by itself and you can ask again |
+| **Stable version** | **₹1000 a month** in India, **$12 a month** in other countries |
+| **To buy** | Contact the owner on WhatsApp from inside Cutroom |
+
+When your time is over, your projects and exported videos stay on your PC.
+
+## Your files and privacy
+
+- Your clips, projects and exports stay on your PC. Your original files are never changed.
+- The login service keeps your name, email, approval, trial end, last visit and app version.
+- Speech is turned into text on your PC. For Tamil and other Indian languages the rough text, without the sound, can go to Claude on your own account.
+- When you edit with Claude, Claude sees the pictures and text it asks for, under your own Claude account.
+- After a check, Cutroom works for up to 3 days without internet, inside your trial.
+
+## Licence
+
+Copyright © 2026. **All rights reserved.** You may use Cutroom while you have permission. You may not copy, resell, take apart or recreate it, or have an AI tool do so. See [LICENSE](LICENSE). FFmpeg, whisper.cpp, yt-dlp, three.js and the fonts keep their own licences, found in *Settings → About → Licences*.
+
+Cutroom is an independent app. Claude is a trademark of Anthropic. Premiere Pro, After Effects and Lumetri are trademarks of Adobe. Neither company makes or endorses Cutroom.
