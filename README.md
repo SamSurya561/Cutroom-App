@@ -24,14 +24,15 @@
 
 | | |
 |---|---|
-| <img src="docs/media/templates.jpg" alt="Motion templates with moving previews"><br>**57 motion templates.** Photo fans, picture wheels, phones, charts, big words. Drop in your own pictures and change text, colour and timing. | <img src="docs/media/premiere.jpg" alt="Cutroom with a layout familiar to Premiere Pro editors"><br>**Made for Premiere Pro editors.** One click in the *View* menu gives you the panel places, tool names and keys you already know. |
+| <img src="docs/media/templates.jpg" alt="Motion templates with moving previews"><br>**57 motion templates.** Photo fans, picture wheels, phones, charts, big words. Drop in your own pictures and change text, colour and timing. | <img src="docs/media/premiere.jpg" alt="Cutroom in the Premiere Pro look"><br>**Premiere Pro look.** Your usual panel places, tool names and keys. [See it below](#made-for-premiere-pro-editors). |
 | <img src="docs/media/effects.jpg" alt="Effects library with live previews"><br>**187 effects and 58 transitions.** Every one has a moving preview made from real footage. | <img src="docs/media/home.jpg" alt="New start screen"><br>**New start screen, sign-in and icons.** Real footage in place of drawings. |
 
 **Also new:** point and surface tracking · masks that follow · face blur · more recorded sound effects · projects with many clips play without freezing.
 
 ## Watch the agents work
 
-<img src="docs/media/agents.jpg" width="100%" alt="Coloured agent cursors placing clips, titles and colour on the timeline">
+<img src="docs/media/agents-working.gif" width="100%" alt="AI agents building a car reel live: the Editor, Music, Titles, Motion, Colour and Sound agents fill an empty timeline">
+<p align="center"><sub>A real recording, not an animation: an empty timeline becomes a 16 second reel, with each agent under its own name and colour.</sub></p>
 
 Connect Claude once in **Settings**, then say what you want: *"Make a 16 second reel from these clips, cut on the beat."* Claude looks at your footage, listens to the sound, edits, checks the result and exports. Every coloured cursor is a real change to your project, and every change can be undone.
 
@@ -41,6 +42,21 @@ Connect Claude once in **Settings**, then say what you want: *"Make a 16 second 
 | **Plan first** | You see the plan and say yes before anything is cut |
 | **Step by step** | One stage at a time: story, cuts, graphics, colour, sound |
 | **Style edit** | Give one clip of someone talking and pick one of 84 styles |
+
+## Made for Premiere Pro editors
+
+<img src="docs/media/premiere-look.gif" width="100%" alt="Cutroom switching to the Premiere Pro look from the View menu">
+
+Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, tool names and keys to the ones your hands already know.
+
+| | |
+|---|---|
+| **Same places** | Project and Effects on the left, Effect Controls in the middle, Program on the right, tools beside the timeline |
+| **Same names** | Lumetri Color, Essential Sound, Razor, Ripple Edit, Rate Stretch, V1 and A1 tracks |
+| **Your projects** | Opens a `.prproj` as a new project, without changing the original, and saves one you can open in Premiere Pro |
+| **Your templates** | Uses `.mogrt` templates and presets already on your PC |
+
+<img src="docs/media/premiere-look.jpg" width="100%" alt="The Premiere Pro look: effects, stabilizer settings, program monitor and timeline">
 
 ## Or do it all by hand
 
