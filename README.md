@@ -1,16 +1,22 @@
 <p align="center"><img src="docs/media/logo.svg" width="96" alt="Cutroom logo"></p>
 <h1 align="center">Cutroom</h1>
-<p align="center"><b>A video editor for Windows that Claude can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
+<p align="center"><b>A video editor for Windows that Claude and other AI apps can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
 <p align="center">
-<img alt="Version 2.3.2" src="https://img.shields.io/badge/version-2.3.2-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Version 2.3.3" src="https://img.shields.io/badge/version-2.3.3-0A0A0A?style=flat-square&labelColor=6B6B70">
 <img alt="Public beta" src="https://img.shields.io/badge/status-beta-0A0A0A?style=flat-square&labelColor=6B6B70">
 <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Android: coming soon" src="https://img.shields.io/badge/Android-coming%20soon-0A0A0A?style=flat-square&labelColor=6B6B70">
 <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-0A0A0A?style=flat-square&labelColor=6B6B70">
 </p>
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.2/Cutroom.Setup.2.3.2.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.3/Cutroom.Setup.2.3.3.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#connect-claude-or-another-ai">Connect an AI</a> · <a href="#coming-soon-for-android">Android</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4"><img src="docs/media/intro-2-3.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then the stabilizer, effects, templates and the Premiere Pro look"></a></p>
 <p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/intro.mp4">Wide intro, 34 s</a></sub></p>
+
+## New in 2.3.3
+
+- **Connect the AI you already use.** Claude, ChatGPT, Gemini, Cursor, Copilot and more, with steps and copy buttons in *Settings → Connect AI*. [Read the guide](docs/connect-ai.md).
+- **Terms and privacy in plain words.** Read both from the sign-in screen and in *Settings → About*.
 
 ## New in 2.3.2
 
@@ -43,14 +49,32 @@
 <img src="docs/media/agents-at-work.gif" width="100%" alt="AI agents building a car reel live: the Editor, Music, Titles, Motion, Colour and Sound agents fill an empty timeline">
 <p align="center"><sub>A real recording at double speed, not an animation: an empty timeline becomes a 16 second reel, with each agent picking from the library under its own name and colour.</sub></p>
 
-Connect Claude once in **Settings**, then say what you want: *"Make a 16 second reel from these clips, cut on the beat."* Claude looks at your footage, listens to the sound, edits, checks the result and exports. Every coloured cursor is a real change to your project, and every change can be undone.
+[Connect Claude or another AI](#connect-claude-or-another-ai) once, then say what you want: *"Make a 16 second reel from these clips, cut on the beat."* It looks at your footage, listens to the sound, edits, checks the result and exports. Every coloured cursor is a real change to your project, and every change can be undone.
 
 | Way to start | What happens |
 |---|---|
-| **Full edit** | Claude decides everything and gives you a finished video |
+| **Full edit** | The AI decides everything and gives you a finished video |
 | **Plan first** | You see the plan and say yes before anything is cut |
 | **Step by step** | One stage at a time: story, cuts, graphics, colour, sound |
 | **Style edit** | Give one clip of someone talking and pick one of 84 styles |
+
+## Connect Claude or another AI
+
+Cutroom speaks **MCP**, the common way for AI apps to use other programs. Any AI app on your PC that can use local MCP servers can edit in Cutroom.
+
+<img src="docs/media/connect-ai.jpg" width="100%" alt="Settings, Connect AI: a button for Claude and steps for other AI apps">
+
+| AI app | How to connect |
+|---|---|
+| **Claude** (desktop app, Claude Code) | In Cutroom: *Settings → Connect AI → Connect Claude*. Then close and open Claude. |
+| **ChatGPT** desktop app, **Codex** | In ChatGPT: *Settings → MCP servers → Add server*, choose STDIO. [Steps](docs/connect-ai.md#chatgpt-and-codex) |
+| **Gemini CLI** | One line in PowerShell. [Steps](docs/connect-ai.md#gemini-cli) |
+| **Cursor** | Paste a short text into `mcp.json`. [Steps](docs/connect-ai.md#cursor) |
+| **VS Code** with Copilot | *MCP: Open User Configuration*, then paste. [Steps](docs/connect-ai.md#vs-code-with-copilot) |
+| **LM Studio**, models on your own PC | *Install → Edit mcp.json*, then paste. [Steps](docs/connect-ai.md#lm-studio) |
+| **Another AI app** | Command: `Cutroom.exe`, argument: `mcp`. [Steps](docs/connect-ai.md#another-ai-app) |
+
+You use your own account with the AI. An AI in a web browser cannot reach Cutroom. Cutroom is made and tested with Claude; how well another AI edits depends on that AI.
 
 ## Made for Premiere Pro editors
 
@@ -80,13 +104,17 @@ Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, t
 
 ## Get started
 
-1. **Download** [`Cutroom.Setup.2.3.2.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.2/Cutroom.Setup.2.3.2.exe) (about 509 MB) and run it. Everything is included.
+1. **Download** [`Cutroom.Setup.2.3.3.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.3/Cutroom.Setup.2.3.3.exe) (about 509 MB) and run it. Everything is included.
 2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
 3. **Press Continue with Google** in Cutroom. Or press **Create account**, type your name, email and a password, then open the link in the mail.
 4. **Wait for approval.** Cutroom opens by itself when the owner lets you in.
-5. **Connect Claude** (optional): *Settings → Claude → Connect Claude*. You need Claude Code or the Claude desktop app and your own Claude account.
+5. **Connect an AI** (optional): *Settings → Connect AI*. One button for Claude, and steps for [ChatGPT, Gemini and others](docs/connect-ai.md).
 
 Needs Windows 10 (version 1809) or newer, 64-bit. A graphics card makes preview and export faster.
+
+## Coming soon for Android
+
+The Cutroom video editor is coming to Android phones and tablets too. There is no date yet and nothing to download. Until then Cutroom runs on Windows; watch this page for news.
 
 ## Beta
 
@@ -99,7 +127,7 @@ When your time is over, your projects and exported videos stay on your PC.
 - Your clips, projects and exports stay on your PC. Your original files are never changed.
 - The login service keeps your name, email, approval, end date, last visit and app version.
 - Speech is turned into text on your PC. For Tamil and other Indian languages the rough text, without the sound, can go to Claude on your own account.
-- When you edit with Claude, Claude sees the pictures and text it asks for, under your own Claude account.
+- When you edit with Claude or another AI app, it sees the pictures and text it asks for, under your own account with its maker.
 - To find updates, Cutroom reads one signed list on this page a few times a day. It sends nothing about you or your projects.
 - After a check, Cutroom works for up to 3 days without internet, while you have access.
 
@@ -111,4 +139,4 @@ Copyright © 2026. **All rights reserved.** You may use Cutroom while you have p
 
 Footage on the sign-in page, the start screen and in the previews is by [Mixkit](https://mixkit.co), under its free licence. Music in the launch video: "Life is a Dream" by Michael Ramir C., also from Mixkit.
 
-Cutroom is an independent app. Claude is a trademark of Anthropic. Premiere Pro, After Effects and Lumetri are trademarks of Adobe. Neither company makes or endorses Cutroom.
+Cutroom is an independent app. Claude is a trademark of Anthropic. Premiere Pro, After Effects and Lumetri are trademarks of Adobe. ChatGPT, Gemini, Cursor, Copilot and the other names belong to their owners. None of these companies makes or endorses Cutroom.
