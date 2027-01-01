@@ -9,8 +9,8 @@
 </p>
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom.Setup.2.3.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta-trial-and-price">Trial and price</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
-<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4">Launch video, 64 s, with sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
+<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
 
 ## New in 2.3
 
@@ -104,6 +104,6 @@ When your time is over, your projects and exported videos stay on your PC.
 
 Copyright © 2026. **All rights reserved.** You may use Cutroom while you have permission. You may not copy, resell, take apart or recreate it, or have an AI tool do so. See [LICENSE](LICENSE). FFmpeg, whisper.cpp, yt-dlp, three.js, Phosphor Icons and the fonts keep their own licences, found in *Settings → About → Licences*.
 
-Footage on the sign-in page, the start screen and in the previews is by [Mixkit](https://mixkit.co), under its free licence.
+Footage on the sign-in page, the start screen and in the previews is by [Mixkit](https://mixkit.co), under its free licence. Music in the launch video: "Life is a Dream" by Michael Ramir C., also from Mixkit.
 
 Cutroom is an independent app. Claude is a trademark of Anthropic. Premiere Pro, After Effects and Lumetri are trademarks of Adobe. Neither company makes or endorses Cutroom.
