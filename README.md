@@ -2,15 +2,24 @@
 <h1 align="center">Cutroom</h1>
 <p align="center"><b>A video editor for Windows that Claude can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
 <p align="center">
-<img alt="Version 2.3.1" src="https://img.shields.io/badge/version-2.3.1-39FF6A?style=flat-square&labelColor=0B0D0C">
-<img alt="Public beta" src="https://img.shields.io/badge/status-beta-39FF6A?style=flat-square&labelColor=0B0D0C">
-<img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-39FF6A?style=flat-square&labelColor=0B0D0C">
-<img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-39FF6A?style=flat-square&labelColor=0B0D0C">
+<img alt="Version 2.3.2" src="https://img.shields.io/badge/version-2.3.2-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Public beta" src="https://img.shields.io/badge/status-beta-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-0A0A0A?style=flat-square&labelColor=6B6B70">
 </p>
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.1/Cutroom.Setup.2.3.1.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.2/Cutroom.Setup.2.3.2.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4"><img src="docs/media/intro-2-3.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then the stabilizer, effects, templates and the Premiere Pro look"></a></p>
 <p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/night-garage.mp4">The finished reel, 16 s</a></sub></p>
+
+## New in 2.3.2
+
+<img src="docs/media/whats-new.jpg" width="100%" alt="The What's new window inside Cutroom, with an extra pack of effects to add">
+
+- **Updates inside the app.** This is the last setup file you need to fetch from this page. Cutroom shows what is new with a picture, and updates when you press the button.
+- **New features without installing.** Small repairs and new effects arrive by themselves and work at once, marked with a **New** badge. You can set each kind to *By itself* or *Ask me*.
+- **Extras to add.** The first one is Print room: two-ink print, blueprint, typed letters and cross stitch.
+- **Black and white.** A clean white Cutroom with black buttons. Prefer dark? *Settings → Look → Dark*, or pick one of the 28 themes.
 
 ## New in 2.3
 
@@ -45,7 +54,7 @@ Connect Claude once in **Settings**, then say what you want: *"Make a 16 second 
 
 ## Made for Premiere Pro editors
 
-<img src="docs/media/premiere-look.gif" width="100%" alt="Cutroom switching to the Premiere Pro look from the View menu">
+<img src="docs/media/premiere-look.gif" width="100%" alt="Cutroom changing from its own white look to the Premiere Pro look">
 
 Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, tool names and keys to the ones your hands already know.
 
@@ -71,7 +80,7 @@ Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, t
 
 ## Get started
 
-1. **Download** [`Cutroom.Setup.2.3.1.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.1/Cutroom.Setup.2.3.1.exe) (about 509 MB) and run it. Everything is included.
+1. **Download** [`Cutroom.Setup.2.3.2.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.2/Cutroom.Setup.2.3.2.exe) (about 509 MB) and run it. Everything is included.
 2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
 3. **Press Continue with Google** in Cutroom. Or press **Create account**, type your name, email and a password, then open the link in the mail.
 4. **Wait for approval.** Cutroom opens by itself when the owner lets you in.
@@ -91,6 +100,7 @@ When your time is over, your projects and exported videos stay on your PC.
 - The login service keeps your name, email, approval, end date, last visit and app version.
 - Speech is turned into text on your PC. For Tamil and other Indian languages the rough text, without the sound, can go to Claude on your own account.
 - When you edit with Claude, Claude sees the pictures and text it asks for, under your own Claude account.
+- To find updates, Cutroom reads one signed list on this page a few times a day. It sends nothing about you or your projects.
 - After a check, Cutroom works for up to 3 days without internet, while you have access.
 
 ## Licence
