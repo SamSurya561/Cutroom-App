@@ -7,10 +7,10 @@
 <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-39FF6A?style=flat-square&labelColor=0B0D0C">
 <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-39FF6A?style=flat-square&labelColor=0B0D0C">
 </p>
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom.Setup.2.3.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta-trial-and-price">Trial and price</a> · <a href="#your-files-and-privacy">Privacy</a></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom.Setup.2.3.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
-<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Launch.mp4"><img src="docs/media/intro-2-3.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then the stabilizer, effects, templates and the Premiere Pro look"></a></p>
+<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
 
 ## New in 2.3
 
@@ -74,31 +74,24 @@ Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, t
 1. **Download** [`Cutroom.Setup.2.3.0.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom.Setup.2.3.0.exe) (about 509 MB) and run it. Everything is included.
 2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
 3. **Press Continue with Google** in Cutroom. Or press **Create account**, type your name, email and a password, then open the link in the mail.
-4. **Wait for approval.** Cutroom opens by itself when the owner lets you in, and your 7 days start.
+4. **Wait for approval.** Cutroom opens by itself when the owner lets you in.
 5. **Connect Claude** (optional): *Settings → Claude → Connect Claude*. You need Claude Code or the Claude desktop app and your own Claude account.
 
 Needs Windows 10 (version 1809) or newer, 64-bit. A graphics card makes preview and export faster.
 
-<img src="docs/media/trial-over.jpg" width="100%" alt="The screen after the trial: buy on WhatsApp or ask for another trial">
+## Beta
 
-## Beta, trial and price
-
-| | |
-|---|---|
-| **Beta** | The owner approves every account |
-| **Trial** | Free, 7 days from approval. It ends by itself and you can ask again |
-| **Stable version** | **₹1000 a month** in India, **$12 a month** in other countries |
-| **To buy** | Contact the owner on WhatsApp from inside Cutroom |
+Cutroom is in beta, and the owner approves every account. Access lasts 7 days from approval, and you can ask for more time from inside the app.
 
 When your time is over, your projects and exported videos stay on your PC.
 
 ## Your files and privacy
 
 - Your clips, projects and exports stay on your PC. Your original files are never changed.
-- The login service keeps your name, email, approval, trial end, last visit and app version.
+- The login service keeps your name, email, approval, end date, last visit and app version.
 - Speech is turned into text on your PC. For Tamil and other Indian languages the rough text, without the sound, can go to Claude on your own account.
 - When you edit with Claude, Claude sees the pictures and text it asks for, under your own Claude account.
-- After a check, Cutroom works for up to 3 days without internet, inside your trial.
+- After a check, Cutroom works for up to 3 days without internet, while you have access.
 
 ## Licence
 
