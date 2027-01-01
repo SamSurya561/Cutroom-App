@@ -10,13 +10,15 @@
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.0/Cutroom.Setup.2.3.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta-trial-and-price">Trial and price</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
-<p align="center"><sub>Every screen here is Cutroom 2.2, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4">Launch video, 64 s, with sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
+<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4">Launch video, 64 s, with sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
 
 ## New in 2.3
-- **Stabilizer.** Steadies shaky clips and stays adjustable: smoothness, method, tripod mode, edges and zoom. Rolling shutter repair straightens leaning lines.
-- **61 sound tools.** Studio reverb with ready-made rooms, reverb of real places, equalisers, tape echo, guitar amplifier and more. Echoes ring on after the clip ends.
-- **More picture effects,** such as steady light, alpha glow, light burst and a garbage matte.
-- **Search by the name you know.** Type the name from Premiere Pro or After Effects and find the matching tool.
+
+| | |
+|---|---|
+| <img src="docs/media/stabilizer.jpg" alt="Stabilizer settings on a car clip"><br>**Stabilizer.** Steadies shaky clips and stays adjustable: smoothness, method, tripod mode, edges and zoom. It also repairs rolling shutter. | <img src="docs/media/studio-reverb.jpg" alt="Studio reverb settings on the music"><br>**61 sound tools.** Studio reverb with ready-made rooms, reverb of real places, equalisers, tape echo and a guitar amplifier. Hear before and after on every card. |
+
+**Also new:** steady light, alpha glow, light burst, garbage matte and more · type a tool's Premiere Pro or After Effects name to find it · reverb and echo ring on after the clip ends.
 
 ## New in 2.2
 
