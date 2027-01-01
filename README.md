@@ -10,7 +10,7 @@
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.2/Cutroom.Setup.2.3.2.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4"><img src="docs/media/intro-2-3.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then the stabilizer, effects, templates and the Premiere Pro look"></a></p>
-<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/night-garage.mp4">The finished reel, 16 s</a></sub></p>
+<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/intro.mp4">Wide intro, 34 s</a></sub></p>
 
 ## New in 2.3.2
 
