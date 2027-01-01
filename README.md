@@ -55,7 +55,7 @@ Connect Claude once in **Settings**, then say what you want: *"Make a 16 second 
 
 Needs Windows 10 (version 1809) or newer, 64-bit. A graphics card makes preview and export faster.
 
-<img src="docs/media/trial.jpg" width="100%" alt="The screen after the trial: buy on WhatsApp or ask for another trial">
+<img src="docs/media/trial-over.jpg" width="100%" alt="The screen after the trial: buy on WhatsApp or ask for another trial">
 
 ## Beta, trial and price
 
