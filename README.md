@@ -31,8 +31,8 @@
 
 ## Watch the agents work
 
-<img src="docs/media/agents-working.gif" width="100%" alt="AI agents building a car reel live: the Editor, Music, Titles, Motion, Colour and Sound agents fill an empty timeline">
-<p align="center"><sub>A real recording, not an animation: an empty timeline becomes a 16 second reel, with each agent under its own name and colour.</sub></p>
+<img src="docs/media/agents-at-work.gif" width="100%" alt="AI agents building a car reel live: the Editor, Music, Titles, Motion, Colour and Sound agents fill an empty timeline">
+<p align="center"><sub>A real recording at double speed, not an animation: an empty timeline becomes a 16 second reel, with each agent picking from the library under its own name and colour.</sub></p>
 
 Connect Claude once in **Settings**, then say what you want: *"Make a 16 second reel from these clips, cut on the beat."* Claude looks at your footage, listens to the sound, edits, checks the result and exports. Every coloured cursor is a real change to your project, and every change can be undone.
 
