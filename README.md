@@ -103,9 +103,11 @@ When your time is over, your projects and exported videos stay on your PC.
 - To find updates, Cutroom reads one signed list on this page a few times a day. It sends nothing about you or your projects.
 - After a check, Cutroom works for up to 3 days without internet, while you have access.
 
+Everything in detail: [Privacy Policy](https://cutroom-app-561.web.app/privacy).
+
 ## Licence
 
-Copyright © 2026. **All rights reserved.** You may use Cutroom while you have permission. You may not copy, resell, take apart or recreate it, or have an AI tool do so. See [LICENSE](LICENSE). FFmpeg, whisper.cpp, yt-dlp, three.js, Phosphor Icons and the fonts keep their own licences, found in *Settings → About → Licences*.
+Copyright © 2026. **All rights reserved.** You may use Cutroom while you have permission. You may not copy, resell, take apart or recreate it, or have an AI tool do so. See [LICENSE](LICENSE) and the [Terms and Conditions](https://cutroom-app-561.web.app/terms). FFmpeg, whisper.cpp, yt-dlp, three.js, Phosphor Icons and the fonts keep their own licences, found in *Settings → About → Licences*.
 
 Footage on the sign-in page, the start screen and in the previews is by [Mixkit](https://mixkit.co), under its free licence. Music in the launch video: "Life is a Dream" by Michael Ramir C., also from Mixkit.
 
