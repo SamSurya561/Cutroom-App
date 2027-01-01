@@ -2,15 +2,24 @@
 <h1 align="center">Cutroom</h1>
 <p align="center"><b>A video editor for Windows that Claude can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
 <p align="center">
-<img alt="Version 2.1.0" src="https://img.shields.io/badge/version-2.1.0-39FF6A?style=flat-square&labelColor=0B0D0C">
+<img alt="Version 2.2.0" src="https://img.shields.io/badge/version-2.2.0-39FF6A?style=flat-square&labelColor=0B0D0C">
 <img alt="Public beta" src="https://img.shields.io/badge/status-beta-39FF6A?style=flat-square&labelColor=0B0D0C">
 <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-39FF6A?style=flat-square&labelColor=0B0D0C">
 <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-39FF6A?style=flat-square&labelColor=0B0D0C">
 </p>
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom.Setup.2.1.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta-trial-and-price">Trial and price</a> · <a href="#your-files-and-privacy">Privacy</a></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom.Setup.2.2.0.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#beta-trial-and-price">Trial and price</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
-<p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom-Launch.mp4">Launch video, 64 s, with sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4"><img src="docs/media/intro.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then colour, themes and export"></a></p>
+<p align="center"><sub>Every screen here is Cutroom 2.2, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Launch.mp4">Launch video, 64 s, with sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom-Intro.mp4">Wide intro, 34 s</a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Night-Garage.mp4">The finished reel, 16 s</a></sub></p>
+
+## New in 2.2
+
+| | |
+|---|---|
+| <img src="docs/media/templates.jpg" alt="Motion templates with moving previews"><br>**57 motion templates.** Photo fans, picture wheels, phones, charts, big words. Drop in your own pictures and change text, colour and timing. | <img src="docs/media/premiere.jpg" alt="Cutroom with a layout familiar to Premiere Pro editors"><br>**Made for Premiere Pro editors.** One click in the *View* menu gives you the panel places, tool names and keys you already know. |
+| <img src="docs/media/effects.jpg" alt="Effects library with live previews"><br>**176 effects and 58 transitions.** Every one has a moving preview made from real footage. | <img src="docs/media/home.jpg" alt="New start screen"><br>**New start screen, sign-in and icons.** Real footage in place of drawings. |
+
+**Also new:** point and surface tracking · masks that follow · face blur · more recorded sound effects · projects with many clips play without freezing.
 
 ## Watch the agents work
 
@@ -30,15 +39,15 @@ Connect Claude once in **Settings**, then say what you want: *"Make a 16 second 
 | | |
 |---|---|
 | <img src="docs/media/colour.jpg" alt="Lumetri Color panel with scopes"><br>**Colour.** Light, white balance, wheels, curves, one-colour changes, scopes and 52 looks. | <img src="docs/media/keyframes.jpg" alt="Graph editor with keyframe curves"><br>**Keyframes.** Move any number over time and shape it in the graph. |
-| <img src="docs/media/effects.jpg" alt="Effects library with live previews"><br>**Library.** 69 effects, 24 transitions and 29 title animations, each with a moving preview. | <img src="docs/media/captions.jpg" alt="Animated captions in Tanglish"><br>**Captions.** Word by word, in several looks. Tamil speech can be written in English letters. |
+| <img src="docs/media/agents.jpg" alt="Titles in the library"><br>**Titles.** 29 title animations with a moving preview, and every letter can be animated. | <img src="docs/media/captions.jpg" alt="Animated captions in Tanglish"><br>**Captions.** Word by word, in several looks. Tamil speech can be written in English letters. |
 | <img src="docs/media/styles.jpg" alt="Shelf of ready styles"><br>**Styles.** 84 complete looks, for people talking and for videos without a face. | <img src="docs/media/assets.jpg" alt="SUN asset pack"><br>**SUN pack.** 599 overlays, backgrounds, transitions, sounds and looks, built in. |
-| <img src="docs/media/themes.jpg" alt="Theme Studio"><br>**Theme Studio.** 27 themes for the app and for your titles. | <img src="docs/media/export.jpg" alt="Export choices"><br>**Export.** H.264, 10 bit HEVC, ProRes, see-through video, GIF or only sound, up to 4K. |
+| <img src="docs/media/themes.jpg" alt="Theme Studio"><br>**Theme Studio.** 28 themes for the app and for your titles. | <img src="docs/media/export.jpg" alt="Export choices"><br>**Export.** H.264, 10 bit HEVC, ProRes, see-through video, GIF or only sound, up to 4K. |
 
-**Also inside:** razor, ripple, roll, slip and slide tools · speed changes, reverse, stabilise and slow motion · masks, blend modes, 3D and particles · mixer with voice clean-up and automatic loudness · Premiere Pro projects in and out · `.mogrt` templates and presets already on your PC · your own [plugins](docs/plugins.md) · panels you can drag and resize.
+**Also inside:** razor, ripple, roll, slip and slide tools · speed changes, reverse, stabilise and slow motion · blend modes, 3D and particles · mixer with voice clean-up and automatic loudness · Premiere Pro projects in and out · `.mogrt` templates and presets already on your PC · your own [plugins](docs/plugins.md) · panels you can drag and resize.
 
 ## Get started
 
-1. **Download** [`Cutroom.Setup.2.1.0.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.1.0/Cutroom.Setup.2.1.0.exe) (about 484 MB) and run it. Everything is included.
+1. **Download** [`Cutroom.Setup.2.2.0.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.2.0/Cutroom.Setup.2.2.0.exe) (about 506 MB) and run it. Everything is included.
 2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
 3. **Press Continue with Google** in Cutroom. Or press **Create account**, type your name, email and a password, then open the link in the mail.
 4. **Wait for approval.** Cutroom opens by itself when the owner lets you in, and your 7 days start.
@@ -69,6 +78,8 @@ When your time is over, your projects and exported videos stay on your PC.
 
 ## Licence
 
-Copyright © 2026. **All rights reserved.** You may use Cutroom while you have permission. You may not copy, resell, take apart or recreate it, or have an AI tool do so. See [LICENSE](LICENSE). FFmpeg, whisper.cpp, yt-dlp, three.js and the fonts keep their own licences, found in *Settings → About → Licences*.
+Copyright © 2026. **All rights reserved.** You may use Cutroom while you have permission. You may not copy, resell, take apart or recreate it, or have an AI tool do so. See [LICENSE](LICENSE). FFmpeg, whisper.cpp, yt-dlp, three.js, Phosphor Icons and the fonts keep their own licences, found in *Settings → About → Licences*.
+
+Footage on the sign-in page, the start screen and in the previews is by [Mixkit](https://mixkit.co), under its free licence.
 
 Cutroom is an independent app. Claude is a trademark of Anthropic. Premiere Pro, After Effects and Lumetri are trademarks of Adobe. Neither company makes or endorses Cutroom.
