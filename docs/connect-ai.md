@@ -6,7 +6,7 @@ An AI app on your PC can edit in Cutroom for you: it looks at your clips, cuts, 
 
 <img src="media/connect-ai.jpg" width="100%" alt="Settings, Connect AI: a button for Claude and steps for other AI apps">
 
-[Claude](#claude) · [ChatGPT and Codex](#chatgpt-and-codex) · [Gemini CLI](#gemini-cli) · [Cursor](#cursor) · [VS Code with Copilot](#vs-code-with-copilot) · [LM Studio](#lm-studio) · [Another AI app](#another-ai-app) · [If it does not work](#if-it-does-not-work)
+[Claude](#claude) · [ChatGPT and Codex](#chatgpt-and-codex) · [Gemini CLI](#gemini-cli) · [Google Antigravity](#google-antigravity) · [Cursor](#cursor) · [VS Code with Copilot](#vs-code-with-copilot) · [LM Studio](#lm-studio) · [Another AI app](#another-ai-app) · [If it does not work](#if-it-does-not-work)
 
 ## Before you start
 
@@ -56,6 +56,25 @@ gemini mcp add -s user cutroom "$env:LOCALAPPDATA\Programs\Cutroom\Cutroom.exe" 
 ```
 
 Start Gemini again and type `/mcp`. Cutroom is in the list.
+
+## Google Antigravity
+
+1. In the Antigravity app open *Plugins → Installed*. Next to *MCP Servers* press *Copy Config File Path*, and open that file. In the Antigravity code editor press `...` at the top of the agent panel, then *MCP Servers → Manage MCP Servers → View raw config*.
+2. Both use the same file: `.gemini\config\mcp_config.json` in your user folder. Make it if it is not there, and add:
+
+```json
+{
+  "mcpServers": {
+    "cutroom": {
+      "command": "C:\\Users\\YOU\\AppData\\Local\\Programs\\Cutroom\\Cutroom.exe",
+      "args": ["mcp"],
+      "timeoutSeconds": 600
+    }
+  }
+}
+```
+
+If the file already has other servers, keep them and add only the `cutroom` part. Save, then start Antigravity again.
 
 ## Cursor
 

@@ -1,17 +1,26 @@
 <p align="center"><img src="docs/media/logo.svg" width="96" alt="Cutroom logo"></p>
 <h1 align="center">Cutroom</h1>
-<p align="center"><b>A video editor for Windows that Claude and other AI apps can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
+<p align="center"><b>A video editor for Windows and Android that Claude and other AI apps can use, and so can you.</b><br>Give it clips. AI agents cut, title, grade and mix on a real timeline. You watch every move and change anything by hand.</p>
 <p align="center">
-<img alt="Version 2.3.3" src="https://img.shields.io/badge/version-2.3.3-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Version 2.4.0" src="https://img.shields.io/badge/version-2.4.0-0A0A0A?style=flat-square&labelColor=6B6B70">
 <img alt="Public beta" src="https://img.shields.io/badge/status-beta-0A0A0A?style=flat-square&labelColor=6B6B70">
 <img alt="Windows 10 and 11, 64-bit" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0A0A0A?style=flat-square&labelColor=6B6B70">
-<img alt="Android: coming soon" src="https://img.shields.io/badge/Android-coming%20soon-0A0A0A?style=flat-square&labelColor=6B6B70">
+<img alt="Android 8 and newer" src="https://img.shields.io/badge/Android-8%2B-0A0A0A?style=flat-square&labelColor=6B6B70">
 <img alt="Built with Rust" src="https://img.shields.io/badge/built%20with-Rust-0A0A0A?style=flat-square&labelColor=6B6B70">
 </p>
-<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.3/Cutroom.Setup.2.3.3.exe"><b>Download for Windows</b></a> · <a href="#get-started">Get started</a> · <a href="#connect-claude-or-another-ai">Connect an AI</a> · <a href="#coming-soon-for-android">Android</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
+<p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.4.0/Cutroom.Setup.2.4.0.exe"><b>Download for Windows</b></a> · <a href="https://github.com/SamSurya561/Cutroom-App/releases/download/v2.4.0/Cutroom.2.4.0.apk"><b>Download for Android</b></a> · <a href="#get-started">Get started</a> · <a href="#connect-claude-or-another-ai">Connect an AI</a> · <a href="#cutroom-for-android">Android</a> · <a href="#beta">Beta</a> · <a href="#your-files-and-privacy">Privacy</a></p>
 
 <p align="center"><a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4"><img src="docs/media/intro-2-3.gif" width="100%" alt="Cutroom editing a car reel: agents build the timeline, then the stabilizer, effects, templates and the Premiere Pro look"></a></p>
 <p align="center"><sub>Every screen here is Cutroom itself, and every video was edited in Cutroom. <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/launch.mp4">Launch video, 88 s, with voice and sound</a> · <a href="https://github.com/SamSurya561/Cutroom-App/raw/main/docs/video/intro.mp4">Wide intro, 34 s</a></sub></p>
+
+## New in 2.4
+
+<img src="docs/media/guide.jpg" width="100%" alt="The new guide inside Cutroom, with a search field and pages from the first video to masks">
+
+- **Cutroom for Android.** The editor for phones and tablets, made for fingers. [Get it](#cutroom-for-android).
+- **A guide for beginners.** Press `F1`, or *Guide* on the start screen. Every step has moving pictures, and a practice project lets you try things without risk.
+- **Search the guide** for a tool, an effect, or the name Premiere Pro uses for it.
+- **Your theme everywhere.** Menus, questions, lists and colour pickers follow it too.
 
 ## New in 2.3.3
 
@@ -104,7 +113,7 @@ Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, t
 
 ## Get started
 
-1. **Download** [`Cutroom.Setup.2.3.3.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.3.3/Cutroom.Setup.2.3.3.exe) (about 509 MB) and run it. Everything is included.
+1. **Download** [`Cutroom.Setup.2.4.0.exe`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.4.0/Cutroom.Setup.2.4.0.exe) (about 516 MB) and run it. Everything is included.
 2. **Windows may show "Windows protected your PC"**, because this beta is not signed yet. Press *More info*, then *Run anyway*, only if you downloaded it from this page.
 3. **Press Continue with Google** in Cutroom. Or press **Create account**, type your name, email and a password, then open the link in the mail.
 4. **Wait for approval.** Cutroom opens by itself when the owner lets you in.
@@ -112,9 +121,15 @@ Choose **View → Premiere Pro look** and Cutroom changes its layout, colours, t
 
 Needs Windows 10 (version 1809) or newer, 64-bit. A graphics card makes preview and export faster.
 
-## Coming soon for Android
+## Cutroom for Android
 
-The Cutroom video editor is coming to Android phones and tablets too. There is no date yet and nothing to download. Until then Cutroom runs on Windows; watch this page for news.
+1. **Download** [`Cutroom.2.4.0.apk`](https://github.com/SamSurya561/Cutroom-App/releases/download/v2.4.0/Cutroom.2.4.0.apk) (about 418 MB) on your phone or tablet and open it. Android asks once to allow installing from your browser or file app.
+2. **Sign in** with the same account as on Windows, or create one. The owner approves every account.
+3. **Press Guide** on the start screen if you are new to editing.
+
+Hold a clip to move it, drag its edge to trim, and pinch the timeline to zoom. Claude, ChatGPT, Gemini, Grok or another AI can edit inside the app (*Settings → AI*), and a small AI can run on the phone itself. Your videos stay on your device.
+
+Needs Android 8 or newer and a 64-bit ARM device. This is the very first Android version, so expect some rough edges.
 
 ## Beta
 
